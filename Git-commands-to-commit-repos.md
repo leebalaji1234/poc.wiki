@@ -3,3 +3,5 @@
 	git status
 	git commit -a
 	git push origin master
+
+Reference : [Git Commands](http://git-scm.com/book/commands)
