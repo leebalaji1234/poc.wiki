@@ -4,7 +4,6 @@
 Open -> Gemfile -> gem "mongoid", "~> 4.0.0"
 
 	bundle install
-
         rails g mongoid:config 
 
 Above command create mongoid.yml file in config directory . There you can create mongodb relates database configurations.
