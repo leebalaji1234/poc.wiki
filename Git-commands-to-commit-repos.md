@@ -1,4 +1,7 @@
-	go to project folder -> git remote -v
+**To Change Other Repository**
+	go to project folder -> git remote -v 
+        git remote set-url origin git@github.com:USERNAME/OTHERREPOSITORY.git  
+**To Add Repository**                                                                
         git remote add origin git@github.com:leebalaji1234/poc.git
 	git add mongodb-sample
 	git status
