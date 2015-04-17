@@ -17,3 +17,5 @@ git error: failed to push some refs to
 
      git pull --rebase origin master
      git push origin master
+
+Reference : [Error Solution](http://stackoverflow.com/questions/24114676/git-error-failed-to-push-some-refs-to)
