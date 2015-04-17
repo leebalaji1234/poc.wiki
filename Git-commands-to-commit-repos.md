@@ -9,3 +9,11 @@
 	git push origin master                                                                                  
 
 Reference : [Git Commands](http://git-scm.com/book/commands)
+
+
+**If error comes like this while on git push**
+
+git error: failed to push some refs to
+
+     git pull --rebase origin master
+     git push origin master
