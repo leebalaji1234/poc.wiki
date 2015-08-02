@@ -1,0 +1,1 @@
+rails my_project -d mysql
