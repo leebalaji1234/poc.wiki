@@ -16,7 +16,8 @@ config/application.rb
 =============================================================================================================
 # Ensure Rack::Cors to run before Warden::Manager used by Devise
 config.middleware.insert_before Warden::Manager, Rack::Cors do
-  allow do
+
+allow do
     origins '*'
     resource '*',
     :headers => :any,
