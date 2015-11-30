@@ -17,7 +17,7 @@ authenticator:
  username_column: email
  password_column: encrypted_password 
 
-gem install ruby-bcrypt
+gem install bcrypt-ruby
 
 ---------------------------------------------------------------------------------------------------------
 
