@@ -22,3 +22,7 @@ Reference : [Error Solution](http://stackoverflow.com/questions/24114676/git-err
 
 ## To Add Multiple Repository
 git add remote <(instead of origin)name> <https://git-socials.git>
+
+Example : 
+
+git add remote publicacc https://github.com/leebalaji1234/poc.git
