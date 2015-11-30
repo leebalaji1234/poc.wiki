@@ -19,3 +19,6 @@ git error: failed to push some refs to
      git push origin master
 
 Reference : [Error Solution](http://stackoverflow.com/questions/24114676/git-error-failed-to-push-some-refs-to)
+
+## To Add Multiple Repository
+git add remote <(instead of origin)name> <https://git-socials.git>
