@@ -26,3 +26,5 @@ git add remote <(instead of origin)name> <https://git-socials.git>
 Example : 
 
 git add remote publicacc https://github.com/leebalaji1234/poc.git
+
+To see git configs list: git config --list
