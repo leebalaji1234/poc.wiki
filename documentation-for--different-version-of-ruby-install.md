@@ -86,3 +86,6 @@ authenticator:
 
 
 rubycas-server -c /home/balaji/.rvm/gems/ruby-2.1.5/gems/rubycas-server-1.1.2/config.yml
+
+
+Raw Documentation notes file : [click here](https://github.com/leebalaji1234/poc/blob/master/different%20version_ruby_install) 
